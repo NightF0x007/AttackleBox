@@ -13,6 +13,8 @@ https://github.com/dingtoffee/StickyParser
 https://github.com/vi/websocat/releases
 https://github.com/PalindromeLabs/STEWS
 https://github.com/thewhiteh4t/FinalRecon
+# Active Directory Web Services (ADWS aka Port 9389)
+go install github.com/Macmod/sopa/cmd/sopa@latest
 ```
 ```
 https://github.com/samratashok/ADModule
