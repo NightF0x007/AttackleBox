@@ -1,6 +1,11 @@
 # Tools Of The Trade
 A collection of tools for CTFs, Forensics, or Engagements.
 
+### Tmux setup
+```
+https://gist.github.com/NightF0x007/50eb3ea4d4bd2cc9a2739f3a3e3dd169
+```
+
 ### Recon
 ```
 https://github.com/vi/websocat
